@@ -65,6 +65,7 @@ Shows one password with symbols and one without, `pw_length` characters long. �
 | `modifier_shift` | `Copy OTP` | Action for ⇧⏎ |
 | `fuzzy_search` | on | Use fuzzy matching when filtering items |
 | `clipboard_timeout` | `30` | Seconds before a copied value is cleared (if unchanged); `0` disables |
+| `copy_window` | on | Show a "Copying…" window that closes once the value is on the clipboard, so you know when it's safe to paste |
 | `check_for_updates` | on | Check GitHub for a new version once a day |
 | `allowed_symbols` | `!@#$%^&*` | Symbols used in generated passwords |
 | `pw_length` | `32` | Default length for generated passwords |

@@ -1,0 +1,78 @@
+{
+  "variablesconfig": {
+    "item_id": {
+      "src": "variable",
+      "scriptenv": true
+    },
+    "item_name": {
+      "src": "variable",
+      "default": " "
+    },
+    "action": {
+      "src": "variable",
+      "scriptenv": true
+    },
+    "clipboard_timeout": {
+      "src": "variable",
+      "scriptenv": true
+    },
+    "reopened": {
+      "src": "variable",
+      "scriptenv": true,
+      "default": ""
+    }
+  },
+  "window": {
+    "title": "1Password",
+    "padding": 16,
+    "size": {
+      "width": 360
+    },
+    "root": {
+      "type": "view",
+      "layout": "inline",
+      "direction": "vertical",
+      "spacing": 6,
+      "events": [
+        {
+          "triggers": "launched",
+          "action": {
+            "type": "script",
+            "src": "../scripts/run.sh",
+            "args": [
+              "ui-copy-item"
+            ],
+            "async": true
+          }
+        }
+      ],
+      "components": [
+        {
+          "type": "label",
+          "text": "{var:item_name}",
+          "font": {
+            "size": "large",
+            "weight": "bold"
+          },
+          "constraints": {
+            "size": {
+              "width": 328
+            }
+          }
+        },
+        {
+          "id": "copying",
+          "type": "label",
+          "text": "Copying…",
+          "linebreak": "wordwrap",
+          "colour": "secondaryLabelColor",
+          "constraints": {
+            "size": {
+              "width": 328
+            }
+          }
+        }
+      ]
+    }
+  }
+}

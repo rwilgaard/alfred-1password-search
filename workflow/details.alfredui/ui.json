@@ -36,6 +36,10 @@
       "src": "variable",
       "scriptenv": true,
       "default": ""
+    },
+    "clipboard_timeout": {
+      "src": "variable",
+      "scriptenv": true
     }
   },
   "pulse": {
